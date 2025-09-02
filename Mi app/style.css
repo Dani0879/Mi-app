@@ -1,0 +1,155 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@700;900&family=Open+Sans:wght@400;600&display=swap');
+
+body, html {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  width: 100%;
+}
+
+.background-gradient {
+  min-height: 100vh;
+  width: 100vw;
+  background: radial-gradient(ellipse at top left, #2d2e4a 60%, #1a1b2f 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.layout-flex {
+  display: flex;
+  gap: 4rem;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  flex-wrap: wrap;
+}
+
+.info-block {
+  max-width: 350px;
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+}
+
+.badge {
+  display: inline-block;
+  background: #23234a;
+  color: #fff;
+  font-size: 0.85rem;
+  padding: 0.3em 1em;
+  border-radius: 1em;
+  font-weight: 600;
+  margin-bottom: 0.5em;
+}
+
+.project {
+  color: #bdbdd7;
+  font-size: 1rem;
+  margin-bottom: 0.5em;
+}
+
+.title-main {
+  margin: 0;
+  line-height: 1.1;
+}
+
+.business {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 900;
+  font-size: 2.5rem;
+  color: #fff;
+}
+
+.blog-card {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 900;
+  font-size: 2.5rem;
+  color: #e07a5f;
+}
+
+.tech {
+  color: #bdbdd7;
+  font-size: 1.1rem;
+  margin-top: 1.5em;
+}
+
+.blog-card-outer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.blog-card-inner {
+  background: #fff;
+  border-radius: 1.5em;
+  box-shadow: 0 8px 32px rgba(44, 44, 84, 0.2);
+  overflow: hidden;
+  width: 350px;
+  max-width: 100%;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+}
+
+.card-img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  display: block;
+}
+
+.card-content {
+  padding: 2em 1.5em 1.5em 1.5em;
+  color: #23234a;
+  display: flex;
+  flex-direction: column;
+  gap: 1em;
+}
+
+.card-title {
+  font-size: 1.3rem;
+  font-weight: 700;
+  margin: 0 0 0.5em 0;
+}
+
+.desc {
+  color: #6e6e8c;
+  font-size: 1rem;
+  margin-bottom: 1em;
+}
+
+.author {
+  display: flex;
+  align-items: center;
+  gap: 1em;
+  margin-top: 1em;
+}
+
+.author-img {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #e07a5f;
+}
+
+.author-name {
+  font-weight: 700;
+  color: #23234a;
+  display: block;
+}
+
+.author-role {
+  font-size: 0.9rem;
+  color: #6e6e8c;
+  display: block;
+}
+
+@media (max-width: 900px) {
+  .layout-flex {
+    flex-direction: column;
+    gap: 2rem;
+    padding: 2rem 0;
+  }
+}
